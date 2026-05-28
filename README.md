@@ -7,7 +7,7 @@ at scale — manually reading thousands of tweets is
 impossible. This project automates that process using NLP.
 
 ## Live demo
-[📊 View dashboard](https://yourname-sentiment-tracker.streamlit.app)
+[📊 View dashboard](https://deep-sentiment-tracker.streamlit.app)
 
 ## Dataset
 Twitter Entity Sentiment Analysis — 74,682 tweets

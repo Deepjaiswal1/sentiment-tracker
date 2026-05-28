@@ -6,9 +6,6 @@ Marketing and brand teams need to monitor public perception
 at scale — manually reading thousands of tweets is
 impossible. This project automates that process using NLP.
 
-## Live demo
-[📊 View dashboard](https://deep-sentiment-tracker.streamlit.app)
-
 ## Dataset
 Twitter Entity Sentiment Analysis — 74,682 tweets
 across 16 brands (Kaggle, CC0 license)
